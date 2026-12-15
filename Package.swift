@@ -11,8 +11,8 @@ let package = Package(
     .library(name: "MobileSDKFeed", targets: [ "MobileSDKFeed" ]),
   ],
   targets: [
-    .binaryTarget(name: "MobileSDK", url: "https://github.com/sportradar/Best-SDK-SPM/releases/download/1.0.1/MobileSDK.xcframework.zip", checksum: "f3c006a99a2da0e1c6a5f8682eefad46f2e53420bb374d7a086ad04e5a691037"),
-    .binaryTarget(name: "MobileSDKData", url: "https://github.com/sportradar/Best-SDK-SPM/releases/download/1.0.1/MobileSDKData.xcframework.zip", checksum: "0f7e1bbc1bd09566dbe8397d904c5c0614ad14795dfd6840143ca02659f4874a"),
-    .binaryTarget(name: "MobileSDKFeed", url: "https://github.com/sportradar/Best-SDK-SPM/releases/download/1.0.1/MobileSDKFeed.xcframework.zip", checksum: "de86a6a04f5c310e31209663839eb8f0ac4536ede4314b2bf6751adeb7b3c82d"),
+    .binaryTarget(name: "MobileSDK", url: "https://github.com/sportradar/Best-SDK-SPM/releases/download/1.0.35/MobileSDK.xcframework.zip", checksum: "9099410b96a58814d19657b8a9a911047100d173ab48d7b67353d71a4650bd1f"),
+    .binaryTarget(name: "MobileSDKData", url: "https://github.com/sportradar/Best-SDK-SPM/releases/download/1.0.35/MobileSDKData.xcframework.zip", checksum: "36804b88cccd5cdcb5db394b9dec1e8d4872f7013a2e5e2192e94eedcb733590"),
+    .binaryTarget(name: "MobileSDKFeed", url: "https://github.com/sportradar/Best-SDK-SPM/releases/download/1.0.35/MobileSDKFeed.xcframework.zip", checksum: "178647cd0680551defb9568f810421f585fd69a5507ed3c7ea091f241907f29c"),
   ]
 )
